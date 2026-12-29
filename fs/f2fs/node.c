@@ -2647,7 +2647,7 @@ update_inode:
 		if (ni.blk_addr != NEW_ADDR &&
 			!f2fs_is_valid_blkaddr(sbi, ni.blk_addr,
 					       DATA_GENERIC)) {
-			f2fs_msg(sbi->sb, KERN_ERR,
+			f2fs_err(sbi,
 				"nat entry is corrupted, run fsck to fix it, ino:%u, nid:%u, blkaddr:%u",
 				ni.ino, ni.nid, ni.blk_addr);
 			set_sbi_flag(sbi, SBI_NEED_FSCK);
